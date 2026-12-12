@@ -1,5 +1,7 @@
 ## Hi there 👋
-[WIP] Website: https://amprobo.github.io/
+Website:
+https://amprobo.github.io/
+https://amprobo.github.io/amphix-doc/
 <!--
 
 **Here are some ideas to get you started:**
